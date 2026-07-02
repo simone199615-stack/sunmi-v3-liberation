@@ -1,0 +1,17 @@
+# Local artifacts / dumps — never commit device images or personal data
+*.img
+*.bin
+*.mbn
+*.apk
+*.log
+*.zip
+dumps/
+backup/
+scratch/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
